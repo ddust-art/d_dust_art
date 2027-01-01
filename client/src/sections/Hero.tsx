@@ -60,7 +60,7 @@ export default function Hero() {
           ease: "easeInOut",
         }}
       >
-        <span className="mb-1 text-sm tracking-wide"></span>
+        <span className="mb-1 text-sm tracking-wide">Scroll to explore</span>
         <ChevronsDown className="h-8 w-8" />
       </motion.button>
     </section>
